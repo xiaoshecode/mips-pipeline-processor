@@ -1,6 +1,6 @@
 # 32-bit MIPS Pipeline Processor
 
-Junpeng She's 2021 five-stage processor project covered a 32-bit MIPS datapath, hazard handling, and FPGA validation with Vivado. This repository preserves the original design report and the Verilog printed in it. A portable core based on that design can be built and exercised with Icarus Verilog.
+Junpeng She's five-stage processor project (July 2022) covered a 32-bit MIPS datapath, hazard handling, and FPGA validation with Vivado. This repository preserves the original design report and the Verilog printed in it. A portable core based on that design can be built and exercised with Icarus Verilog.
 
 | Path | Contents |
 | --- | --- |
